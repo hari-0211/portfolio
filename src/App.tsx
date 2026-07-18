@@ -243,49 +243,49 @@ export default function App() {
 
               {/* Contact chips */}
               <div className="flex flex-wrap gap-3">
-              <a href="tel:+919843325345" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
-                <Phone size={12} className="text-cyan-400" /> +91 98433 25345
-              </a>
-              <a href="mailto:hariharanav102006@gmail.com" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
-                <Mail size={12} className="text-cyan-400" /> hariharanav102006@gmail.com
-              </a>
-              <a href="https://www.linkedin.com/in/hariharan-arthanaraneeswaran-479b682a2/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
-                <Linkedin size={12} className="text-cyan-400" /> LinkedIn
-              </a>
-              <a href="https://github.com/hari-0211" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
-                <Github size={12} className="text-cyan-400" /> GitHub
-              </a>
-              <a href="https://leetcode.com/u/hariharan_0211/"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors"
->
-  <Code2 size={12} className="text-cyan-400" /> LeetCode
-</a>
-              
+                <a href="tel:+919843325345" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
+                  <Phone size={12} className="text-cyan-400" /> +91 98433 25345
+                </a>
+                <a href="mailto:hariharanav102006@gmail.com" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
+                  <Mail size={12} className="text-cyan-400" /> hariharanav102006@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/hariharan-arthanaraneeswaran-479b682a2/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
+                  <Linkedin size={12} className="text-cyan-400" /> LinkedIn
+                </a>
+                <a href="https://github.com/hari-0211" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
+                  <Github size={12} className="text-cyan-400" /> GitHub
+                </a>
+                <a
+                  href="https://leetcode.com/u/hariharan_0211/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors"
+                >
+                  <Code2 size={12} className="text-cyan-400" /> LeetCode
+                </a>
+              </div>
+            </div>
+
+            <div className="relative rounded-[2rem] overflow-hidden border border-white/10 bg-slate-900/70 shadow-2xl shadow-cyan-500/10 h-[480px]">
+              <img
+                src={`${import.meta.env.BASE_URL}profile.jpg`}
+                alt="Hariharan A V"
+                className="h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-slate-950/20" />
+              <div className="absolute bottom-6 left-6 right-6 rounded-3xl border border-white/10 bg-slate-950/75 p-5 backdrop-blur-xl">
+                <p className="text-xs uppercase tracking-[0.3em] text-cyan-400 mb-2">Profile</p>
+                <h2 className="text-3xl font-bold text-white">HARIHARAN A V</h2>
+                <p className="mt-2 text-sm text-slate-300">ECE Student &amp; Software Developer</p>
+              </div>
             </div>
           </div>
 
-          <div className="relative rounded-[2rem] overflow-hidden border border-white/10 bg-slate-900/70 shadow-2xl shadow-cyan-500/10 h-[480px]">
-            <img
-              src={`${import.meta.env.BASE_URL}profile.jpg`}
-              alt="Hariharan A V"
-              className="h-full w-full object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-slate-950/20" />
-            <div className="absolute bottom-6 left-6 right-6 rounded-3xl border border-white/10 bg-slate-950/75 p-5 backdrop-blur-xl">
-              <p className="text-xs uppercase tracking-[0.3em] text-cyan-400 mb-2">Profile</p>
-              <h2 className="text-3xl font-bold text-white">HARIHARAN A V</h2>
-              <p className="mt-2 text-sm text-slate-300">ECE Student &amp; Software Developer</p>
-            </div>
+          {/* Scroll hint */}
+          <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-slate-600 animate-bounce">
+            <span className="text-xs tracking-widest uppercase">Scroll</span>
+            <ChevronDown size={16} />
           </div>
-          </div>
-
-            {/* Scroll hint */}
-            <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-slate-600 animate-bounce">
-              <span className="text-xs tracking-widest uppercase">Scroll</span>
-              <ChevronDown size={16} />
-            </div>
         </div>
       </section>
       {/* ───────────── SKILLS ───────────── */}
