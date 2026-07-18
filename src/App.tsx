@@ -165,7 +165,7 @@ export default function App() {
               </button>
             ))}
             <a
-              href="/Hariharan_AV_Resume_IT.pdf"
+              href={`${import.meta.env.BASE_URL}Hariharan_AV_Resume_IT.pdf`}
               download
               className="flex items-center gap-1.5 px-4 py-2 bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-sm font-600 rounded-lg transition-colors font-semibold"
             >
@@ -192,7 +192,7 @@ export default function App() {
               </button>
             ))}
             <a
-              href="/Hariharan_AV_Resume_IT.pdf"
+              href={`${import.meta.env.BASE_URL}Hariharan_AV_Resume_IT.pdf`}
               download
               className="flex items-center gap-1.5 w-fit px-4 py-2 bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-sm font-semibold rounded-lg transition-colors"
             >
@@ -205,44 +205,44 @@ export default function App() {
       {/* ───────────── HERO ───────────── */}
       <section id="about" className="relative min-h-screen flex flex-col justify-center px-6 pt-16">
         <div className="max-w-6xl mx-auto w-full">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-cyan-400 text-xs font-medium mb-8 animate-pulse">
-              <span className="w-2 h-2 bg-cyan-400 rounded-full" />
-              Open to entry-level opportunities
-            </div>
+          <div className="grid gap-12 lg:grid-cols-[1.3fr_0.9fr] items-center">
+            <div className="max-w-3xl">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-cyan-400 text-xs font-medium mb-8 animate-pulse">
+                <span className="w-2 h-2 bg-cyan-400 rounded-full" />
+                Open to entry-level opportunities
+              </div>
 
-            <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 leading-tight" style={{ fontFamily: 'Syne, sans-serif' }}>
-              HARIHARAN A V<br />
-              {/* <span className="text-gradient">A V</span> */}
-            </h1>
+              <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 leading-tight" style={{ fontFamily: 'Syne, sans-serif' }}>
+                HARIHARAN A V
+              </h1>
 
-            <p className="text-xl md:text-2xl text-slate-400 font-light mb-6">
-              ECE Student &amp; Software Developer
-            </p>
+              <p className="text-xl md:text-2xl text-slate-400 font-light mb-6">
+                ECE Student &amp; Software Developer
+              </p>
 
-            <p className="text-slate-400 text-base md:text-lg leading-relaxed max-w-2xl mb-10">
-              Final-year Electronics and Communication Engineering student skilled in Android development,
-              AI-based systems, and web technologies. Passionate about building intelligent, data-driven
-              applications that solve real-world problems.
-            </p>
+              <p className="text-slate-400 text-base md:text-lg leading-relaxed max-w-2xl mb-10">
+                Final-year Electronics and Communication Engineering student skilled in Android development,
+                AI-based systems, and web technologies. Passionate about building intelligent, data-driven
+                applications that solve real-world problems.
+              </p>
 
-            <div className="flex flex-wrap gap-4 mb-14">
-              <button
-                onClick={() => scrollTo('Projects')}
-                className="flex items-center gap-2 px-6 py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold rounded-xl transition-all hover:scale-105 active:scale-95"
-              >
-                View Projects <ArrowUpRight size={16} />
-              </button>
-              <button
-                onClick={() => scrollTo('Contact')}
-                className="flex items-center gap-2 px-6 py-3 glass text-white hover:bg-white/10 rounded-xl transition-all hover:scale-105 active:scale-95 font-medium"
-              >
-                Get In Touch
-              </button>
-            </div>
+              <div className="flex flex-wrap gap-4 mb-14">
+                <button
+                  onClick={() => scrollTo('Projects')}
+                  className="flex items-center gap-2 px-6 py-3 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold rounded-xl transition-all hover:scale-105 active:scale-95"
+                >
+                  View Projects <ArrowUpRight size={16} />
+                </button>
+                <button
+                  onClick={() => scrollTo('Contact')}
+                  className="flex items-center gap-2 px-6 py-3 glass text-white hover:bg-white/10 rounded-xl transition-all hover:scale-105 active:scale-95 font-medium"
+                >
+                  Get In Touch
+                </button>
+              </div>
 
-            {/* Contact chips */}
-            <div className="flex flex-wrap gap-3">
+              {/* Contact chips */}
+              <div className="flex flex-wrap gap-3">
               <a href="tel:+919843325345" className="flex items-center gap-2 px-3 py-1.5 glass rounded-full text-slate-400 hover:text-white text-xs transition-colors">
                 <Phone size={12} className="text-cyan-400" /> +91 98433 25345
               </a>
@@ -265,15 +265,29 @@ export default function App() {
               
             </div>
           </div>
-        </div>
 
-        {/* Scroll hint */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-slate-600 animate-bounce">
-          <span className="text-xs tracking-widest uppercase">Scroll</span>
-          <ChevronDown size={16} />
+          <div className="relative rounded-[2rem] overflow-hidden border border-white/10 bg-slate-900/70 shadow-2xl shadow-cyan-500/10 h-[480px]">
+            <img
+              src={`${import.meta.env.BASE_URL}profile.jpg`}
+              alt="Hariharan A V"
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-slate-950/20" />
+            <div className="absolute bottom-6 left-6 right-6 rounded-3xl border border-white/10 bg-slate-950/75 p-5 backdrop-blur-xl">
+              <p className="text-xs uppercase tracking-[0.3em] text-cyan-400 mb-2">Profile</p>
+              <h2 className="text-3xl font-bold text-white">HARIHARAN A V</h2>
+              <p className="mt-2 text-sm text-slate-300">ECE Student &amp; Software Developer</p>
+            </div>
+          </div>
+          </div>
+
+            {/* Scroll hint */}
+            <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 text-slate-600 animate-bounce">
+              <span className="text-xs tracking-widest uppercase">Scroll</span>
+              <ChevronDown size={16} />
+            </div>
         </div>
       </section>
-
       {/* ───────────── SKILLS ───────────── */}
       <section id="skills" className="py-24 px-6">
         <div className="max-w-6xl mx-auto">
@@ -363,6 +377,7 @@ export default function App() {
             <h2 className="section-heading">Experience</h2>
             <div className="w-12 h-0.5 bg-gradient-to-r from-cyan-400 to-blue-500 mb-12" />
           </FadeIn>
+          
 
           <div className="relative">
             {/* Timeline line */}
@@ -374,8 +389,36 @@ export default function App() {
                 <div className="hidden md:flex absolute left-0 top-6 w-12 h-12 rounded-full glass border border-cyan-500/30 items-center justify-center">
                   <Briefcase size={18} className="text-cyan-400" />
                 </div>
+<div className="glass rounded-2xl p-6 md:p-8 mt-5 hover:bg-white/[0.07] transition-all duration-300">
+  <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
+    <div>
+      <h3 className="text-xl font-bold text-white">Code Bind Technologies</h3>
+      <p className="text-cyan-400 text-sm font-medium mt-0.5">
+        Web Development Internship
+      </p>
+    </div>
+    <span className="flex items-center gap-1.5 px-3 py-1.5 glass rounded-full text-slate-400 text-xs whitespace-nowrap self-start">
+      <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full" />
+      December 2024 – January 2025
+    </span>
+  </div>
 
-                <div className="glass rounded-2xl p-6 md:p-8 hover:bg-white/[0.07] transition-all duration-300">
+  <ul className="space-y-3">
+    <li className="flex gap-3 text-slate-400 text-sm leading-relaxed">
+      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
+      Developed responsive and user-friendly web applications using HTML, CSS,
+      JavaScript, and Bootstrap while following modern web development
+      practices.
+    </li>
+    <li className="flex gap-3 text-slate-400 text-sm leading-relaxed">
+      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
+      Collaborated with the development team to implement new features, debug
+      applications, and optimize website performance for an improved user
+      experience.
+    </li>
+  </ul>
+</div>
+                <div className="glass rounded-2xl p-6 md:p-8 mt-5 hover:bg-white/[0.07] transition-all duration-300">
                   <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
                     <div>
                       <h3 className="text-xl font-bold text-white">NLC India Limited</h3>
@@ -386,6 +429,7 @@ export default function App() {
                       June 2025 – July 2025
                     </span>
                   </div>
+
 
                   <ul className="space-y-3">
                     <li className="flex gap-3 text-slate-400 text-sm leading-relaxed">
@@ -398,6 +442,62 @@ export default function App() {
                     </li>
                   </ul>
                 </div>
+                
+                {/* <div className="glass rounded-2xl p-6 md:p-8 mt-5 hover:bg-white/[0.07] transition-all duration-300">
+  <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
+    <div>
+      <h3 className="text-xl font-bold text-white">Code Bind Technologies</h3>
+      <p className="text-cyan-400 text-sm font-medium mt-0.5">
+        Web Development Internship
+      </p>
+    </div>
+    <span className="flex items-center gap-1.5 px-3 py-1.5 glass rounded-full text-slate-400 text-xs whitespace-nowrap self-start">
+      <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full" />
+      December 2023 – January 2024
+    </span>
+  </div>
+
+  <ul className="space-y-3">
+    <li className="flex gap-3 text-slate-400 text-sm leading-relaxed">
+      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
+      Developed responsive and user-friendly web applications using HTML, CSS,
+      JavaScript, and Bootstrap while following modern web development
+      practices.
+    </li>
+    <li className="flex gap-3 text-slate-400 text-sm leading-relaxed">
+      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
+      Collaborated with the development team to implement new features, debug
+      applications, and optimize website performance for an improved user
+      experience.
+    </li>
+  </ul>
+</div> */}
+<div className="glass rounded-2xl p-6 md:p-8 mt-5 hover:bg-white/[0.07] transition-all duration-300">
+  <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-5">
+    <div>
+      <h3 className="text-xl font-bold text-white">SBS Technologies</h3>
+      <p className="text-cyan-400 text-sm font-medium mt-0.5">
+        App Development Internship
+      </p>
+    </div>
+    <span className="flex items-center gap-1.5 px-3 py-1.5 glass rounded-full text-slate-400 text-xs whitespace-nowrap self-start">
+      <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full" />
+      December 2025 – January 2026
+    </span>
+  </div>
+
+  <ul className="space-y-3">
+    <li className="flex gap-3 text-slate-400 text-sm leading-relaxed">
+      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
+      Developed Android applications using Kotlin and Android Studio, focusing on intuitive user interfaces, efficient navigation, and responsive performance.
+    </li>
+    <li className="flex gap-3 text-slate-400 text-sm leading-relaxed">
+      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
+      Collaborated with the development team to implement new features, integrate APIs, debug applications, and follow industry-standard mobile development practices.
+    </li>
+  </ul>
+</div>
+                
               </div>
             </FadeIn>
           </div>
@@ -564,7 +664,7 @@ export default function App() {
           <p style={{ fontFamily: 'Syne, sans-serif' }} className="font-bold text-slate-500">
             HAV<span className="text-cyan-500/50">.</span>
           </p>
-          <p>Hariharan A V &mdash; Tiruchengode, Tamil Nadu</p>
+          <p>HARIHARAN A V &mdash; Tiruchengode, Tamil Nadu</p>
         </div>
       </footer>
     </div>
